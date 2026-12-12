@@ -4,7 +4,17 @@
 
 <section class="release" id="unreleased">
 
-## Unreleased (2026-11-15)
+## Unreleased (2026-12-12)
+
+<section class="bug-fixes">
+
+### Bug Fixes
+
+-   [`12adab4`](https://github.com/stdlib-js/stdlib/commit/12adab48dafb29d089b9b75566cf0e263c38ef9e) - correct return and parameter types in `array/base` declarations [(#12364)](https://github.com/stdlib-js/stdlib/pull/12364)
+
+</section>
+
+<!-- /.bug-fixes -->
 
 <section class="commits">
 
@@ -12,6 +22,7 @@
 
 <details>
 
+-   [`12adab4`](https://github.com/stdlib-js/stdlib/commit/12adab48dafb29d089b9b75566cf0e263c38ef9e) - **fix:** correct return and parameter types in `array/base` declarations [(#12364)](https://github.com/stdlib-js/stdlib/pull/12364) _(by Philipp Burckhardt, Athan Reines)_
 -   [`4ef61be`](https://github.com/stdlib-js/stdlib/commit/4ef61be14fae1ba8a9f1bc2d6ef0caaf648ee5be) - **bench:** refactor to use string interpolation in `array/base/flatten-by` [(#10678)](https://github.com/stdlib-js/stdlib/pull/10678) _(by Siddhartha Mondal)_
 
 </details>
@@ -24,8 +35,10 @@
 
 ### Contributors
 
-A total of 1 person contributed to this release. Thank you to this contributor:
+A total of 3 people contributed to this release. Thank you to the following contributors:
 
+-   Athan Reines
+-   Philipp Burckhardt
 -   Siddhartha Mondal
 
 </section>
